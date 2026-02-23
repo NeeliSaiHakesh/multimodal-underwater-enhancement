@@ -1,0 +1,174 @@
+/* Premium macOS-style theme for Multimodal Underwater Enhancement */
+
+/* Background: ONLY on dedicated central background widget */
+QWidget#centralBackground {
+    background: qlineargradient(
+        x1:0, y1:0, x2:0, y2:1,
+        stop:0 #FDF6E3,
+        stop:1 #EAF4FB
+    );
+}
+
+/* Header */
+QLabel#titleLabel {
+    color: #1F2933;
+    font-size: 28px;
+    font-weight: bold;
+    padding: 8px 0;
+}
+
+QLabel#subtitleLabel {
+    color: #4B5563;
+    font-size: 14px;
+    padding: 4px 0 16px 0;
+}
+
+/* Cards */
+QFrame#cardFrame {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 18px;
+    padding: 16px;
+}
+
+QFrame#cardFrame QLabel#cardTitle {
+    color: #1F2933;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 0 0 8px 0;
+}
+
+/* Buttons: ONLY primaryButton, no global QPushButton */
+QPushButton#primaryButton {
+    background-color: #87CEEB;
+    color: #1F2933;
+    border-radius: 20px;
+    border: none;
+    padding: 14px 28px;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #6BB7E6;
+}
+
+QPushButton#primaryButton:pressed {
+    background-color: #5BA9D6;
+}
+
+QPushButton#primaryButton:disabled {
+    background-color: #CDEAF7;
+    color: #6B7280;
+}
+
+/* Combo, Slider, Checkbox, ProgressBar */
+QComboBox {
+    background: rgba(255, 255, 255, 0.9);
+    color: #1F2933;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 10px;
+    padding: 8px 14px;
+    min-width: 160px;
+    font-size: 13px;
+}
+
+QComboBox:hover {
+    border-color: #87CEEB;
+}
+
+QComboBox::drop-down {
+    border: none;
+    padding-right: 8px;
+}
+
+QComboBox QAbstractItemView {
+    background: white;
+    border-radius: 8px;
+    selection-background-color: #EAF4FB;
+}
+
+QSlider::groove:horizontal {
+    height: 6px;
+    background: rgba(0, 0, 0, 0.08);
+    border-radius: 3px;
+}
+
+QSlider::handle:horizontal {
+    background: #87CEEB;
+    width: 18px;
+    margin: -6px 0;
+    border-radius: 9px;
+}
+
+QSlider::handle:horizontal:hover {
+    background: #6BB7E6;
+}
+
+QSlider::sub-page:horizontal {
+    background: #87CEEB;
+    border-radius: 3px;
+}
+
+QCheckBox {
+    color: #1F2933;
+    font-size: 13px;
+    spacing: 8px;
+}
+
+QCheckBox::indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 2px solid #87CEEB;
+    background: white;
+}
+
+QCheckBox::indicator:checked {
+    background: #87CEEB;
+}
+
+QProgressBar {
+    border: none;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.06);
+    text-align: center;
+    height: 8px;
+}
+
+QProgressBar::chunk {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0,
+        stop:0 #87CEEB,
+        stop:1 #6BB7E6);
+    border-radius: 6px;
+}
+
+/* Info panel (fixed 300px) */
+QFrame#infoCard {
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 18px;
+    padding: 20px;
+}
+
+QLabel#infoTitle {
+    color: #4B5563;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 0 0 2px 0;
+}
+
+QLabel#infoValue {
+    color: #1F2933;
+    font-size: 13px;
+    padding: 0 0 10px 0;
+}
+
+QLabel#infoValue:last-child {
+    padding-bottom: 0;
+}
+
+/* Separator */
+QFrame#separator {
+    background: #1F2933;
+    max-height: 1px;
+    border: none;
+}

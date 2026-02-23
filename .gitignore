@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+qt_env_312/
+venv/
+.env/
+
+# Mac
+.DS_Store
+
+# Model weights
+*.pt
+*.pth
+checkpoints/
+
+# Logs
+*.log
+
